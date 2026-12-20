@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using Microsoft.EntityFrameworkCore;
 using LeaderAnalytics.AdaptiveClient.EntityFrameworkCore;
-using Pomelo.EntityFrameworkCore.MySql;
+using Microting.EntityFrameworkCore.MySql;
 
 namespace Zamagon.Services.Common
 {
